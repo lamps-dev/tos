@@ -1,5 +1,5 @@
 # Terms of Service
-**Effective Date:** January 3, 2026
+**Effective Date:** March 21, 2026
 
 ### 1. Acceptance of Terms
 By using any software, Discord bots, or services provided by **Lamps-dev**, **Lora-team**, **Kat-linux**, or **Lamp Studios** (collectively, "the Developer"), you agree to be bound by these terms. If you do not agree, please do not use the services.
@@ -18,11 +18,10 @@ By using any software, Discord bots, or services provided by **Lamps-dev**, **Lo
 * **Access:** Beta access may be revoked at any time at the Developer's discretion.
 
 ### 4. Intellectual Property
-Unless otherwise stated in a project's specific repository (via an MIT, GPL, or other license), all code and assets are the property of the Developer. Open-source projects are governed by their respective licenses found on the GitHub organizations: **Lamps-dev**, **Lora-team**, **Kat-linux**, and **Lamp Studios**.
+Unless otherwise stated in a project's specific repository, all code and assets are the property of the Developer. Open-source projects are governed by their respective licenses found on the GitHub organizations: **Lamps-dev**, **Lora-team**, **Kat-linux**, and **Lamp Studios**. **lmp-bot-beta** is licensed under the [Apache 2.0 License](https://github.com/lamp-studios/lmpbot-beta/blob/main/LICENSE).
 
 ### 5. Disclaimer of Warranty
 All services are provided **"AS IS."** The Developer makes no guarantees that the services will be uninterrupted, error-free, or secure. Use them at your own risk.
 
 ### 6. Limitation of Liability
 The Developer shall not be liable for any damages (including data loss or server downtime) arising from the use or inability to use the services.
-
