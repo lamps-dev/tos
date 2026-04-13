@@ -7,14 +7,14 @@ This Privacy Policy applies to all software, Discord bots, and services provided
 
 ### 1. What Data We Collect
 
-When using **lmp-bot-beta**, the following data may be collected and stored locally via a SQLite database (ForgeDB):
+When using **lmp-bot-beta**, the following data may be collected and stored locally via a SQLite database:
 
 * **Discord User IDs** — used to identify users across commands and features
 * **Verification Status** — whether a user has completed the verification process within a server
 * **Message Content** — the bot listens to message events (via the `MessageContent` intent) for prefix command handling and anti-bot channel detection. Message content is **not persistently stored** unless explicitly required by a command
 * **Server/Guild IDs** — collected passively through Discord's API as part of normal bot operation (e.g. guild events, invite tracking)
 * **Invite Data** — the bot uses the `GuildInvites` intent and may process invite metadata for server management purposes
-* **Server Scraper (separate tool)** — `server_scraper.js` is a standalone tool that collects publicly available Discord server invite data. This is independent of the main bot
+* **Server Scraper (separate tool)** — a standalone scraper tool that collects publicly available Discord server invite data. This is independent of the main bot
 
 > ⚠️ **Note:** As lmp-bot-beta is in active beta development, the exact scope of data collection may expand or change. This policy will be updated accordingly.
 
@@ -45,7 +45,7 @@ No data is shared with any other third party.
 
 ### 4. Data Storage & Security
 
-* All bot data is stored in a local **SQLite database** (`forge.db`) powered by ForgeDB
+* All bot data is stored in a local **SQLite database** (`forge.db`) accessed via the `aiosqlite` Python library
 * No data is uploaded to external cloud storage or third-party databases
 * Sensitive credentials (bot tokens, etc.) are stored in environment variables and are **never** committed to version control
 * As this is a beta project, we cannot guarantee perfect data security. Use the services at your own risk.
