@@ -14,7 +14,7 @@ By using any software, Discord bots, or services provided by **Lamps-dev**, **Lo
 * **Beta Nature:** The bot is under active development. Features may change, break, or be removed at any time without notice.
 * **No Guarantees:** Uptime, data persistence, and feature availability are not guaranteed during the beta period.
 * **Feedback:** Bug reports and feedback are welcomed but do not obligate the Developer to act on them.
-* **Data:** The bot uses a local SQLite database (ForgeDB) for persistence. The Developer is not liable for any data loss resulting from database resets, migrations, or bot downtime.
+* **Data:** The bot uses a local SQLite database for persistence. The Developer is not liable for any data loss resulting from database resets, migrations, or bot downtime.
 * **Access:** Beta access may be revoked at any time at the Developer's discretion.
 
 ### 4. Intellectual Property
